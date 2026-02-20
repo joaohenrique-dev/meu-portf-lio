@@ -1,0 +1,438 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portfolio pessoal de Desenvolvedor Front-end Sênior - Criativo, moderno e profissional"
+    />
+    <meta
+      name="keywords"
+      content="portfolio, desenvolvedor, front-end, html, css, javascript"
+    />
+    <meta name="author" content="Seu Nome" />
+    <title>Desenvolvedor Front-end</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+      <div class="nav-container">
+        <a href="#home" class="logo">
+          <span class="logo-text">Meu Portfólio</span>
+        </a>
+
+        <ul class="nav-menu" id="nav-menu">
+          <li class="nav-item">
+            <a href="#home" class="nav-link active">Início</a>
+          </li>
+          <li class="nav-item">
+            <a href="#about" class="nav-link">Sobre</a>
+          </li>
+          <li class="nav-item">
+            <a href="#projects" class="nav-link">Projetos</a>
+          </li>
+          <li class="nav-item">
+            <a href="#technologies" class="nav-link">Tecnologias</a>
+          </li>
+          <li class="nav-item">
+            <a href="#contact" class="nav-link">Contato</a>
+          </li>
+        </ul>
+
+        <div class="hamburger" id="hamburger">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="hero-bg"></div>
+      <div class="hero-content">
+        <div class="hero-text">
+          <p class="hero-greeting">Olá, eu sou</p>
+          <h1 class="hero-name">João Henrique B</h1>
+          <h2 class="hero-title">Desenvolvedor Front-end Sênior</h2>
+          <p class="hero-tagline">
+            Transformando ideias em experiências digitais extraordinárias.
+            Criando interfaces modernas,performáticas e memoráveis.
+          </p>
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">Ver Projetos</a>
+            <a href="#contact" class="btn btn-secondary">Contato</a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <div class="profile-container">
+            <div class="profile-ring"></div>
+            <div class="profile-ring delay-1"></div>
+            <div class="profile-ring delay-2"></div>
+            <img
+              src="IMG/WhatsApp Image 2026-02-04 at 19.42.08.jpeg"
+              alt="Foto de perfil"
+              class="profile-photo"
+            />
+          </div>
+        </div>
+      </div>
+      <div class="scroll-indicator">
+        <a href="#about">
+          <div class="mouse">
+            <div class="wheel"></div>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Sobre Mim</h2>
+          <div class="section-line"></div>
+        </div>
+        <div class="about-content">
+          <div class="about-image">
+            <div class="about-image-wrapper">
+              <img
+                src="IMG/henrique.jpeg"
+                alt="Workspace"
+              />
+            </div>
+          </div>
+          <div class="about-text">
+            <h3>Apaixonado por criar experiências digitais extraordinárias</h3>
+            <p>
+              Sou um desenvolvedor front-end sênior com mais de 5 anos de
+              experiência em criar interfaces web modernas e intuitivas. Minha
+              especialidade está em transformar designs complexos em código
+              limpo, performático e acessível.
+            </p>
+            <p>
+              Trabalho com as mais recentes tecnologias e melhores práticas de
+              desenvolvimento, sempre focando na experiência do usuário e na
+              performance. Meu objetivo é entregar projetos que não apenas
+              atendam, mas superem as expectativas.
+            </p>
+            <div class="about-stats">
+              <div class="stat-item">
+                <span class="stat-number">2+</span>
+                <span class="stat-label">Anos de Experiência</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number">50+</span>
+                <span class="stat-label">Projetos Entregues</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number">20+</span>
+                <span class="stat-label">Clientes Satisfeitos</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Meus Projetos</h2>
+          <div class="section-line"></div>
+        </div>
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <div class="project-card reveal">
+            <div class="project-image">
+              <img
+                src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&h=400&fit=crop"
+                alt="Projeto 1"
+              />
+              <div class="project-overlay">
+                <a
+                  href="https://joaohenrique-dev.github.io/E-Commerce-Moderno/"
+                  target="_blank"
+                  class="project-btn"
+                >
+                  <i class="fab fa-github"></i> GitHub
+                </a>
+                <a href="https://joaohenrique-dev.github.io/E-Commerce-Moderno/" target="_blank" class="project-btn">
+                  <i class="fas fa-external-link-alt"></i> Ver Projeto
+                </a>
+              </div>
+            </div>
+            <div class="project-info">
+              <h3>E-Commerce Moderno</h3>
+              <p>
+                Plataforma de e-commerce completa com carrinho de compras,
+                sistema de pagamentos e painel admin.
+              </p>
+              <div class="project-tech">
+                <span class="tech-tag">HTML5</span>
+                <span class="tech-tag">CSS3</span>
+                <span class="tech-tag">JavaScript</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2 -->
+          <div class="project-card reveal">
+            <div class="project-image">
+              <img
+                src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=400&fit=crop"
+                alt="Projeto 2"
+              />
+              <div class="project-overlay">
+                <a
+                  href="https://joaohenrique-dev.github.io/Dashboard-Analytics/"
+                  target="_blank"
+                  class="project-btn"
+                >
+                  <i class="fab fa-github"></i> GitHub
+                </a>
+                <a href="https://joaohenrique-dev.github.io/Dashboard-Analytics/" target="_blank" class="project-btn">
+                  <i class="fas fa-external-link-alt"></i> Ver Projeto
+                </a>
+              </div>
+            </div>
+            <div class="project-info">
+              <h3>Dashboard Analytics</h3>
+              <p>
+                Dashboard interativo com gráficos em tempo real, análise de
+                dados e relatórios personalizados.
+              </p>
+              <div class="project-tech">
+                <span class="tech-tag">HTML5</span>
+                <span class="tech-tag">CSS3</span>
+                <span class="tech-tag">JavaScript</span>
+                <span class="tech-tag">Chart.js</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 3 -->
+          <div class="project-card reveal">
+            <div class="project-image">
+              <img
+                src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=600&h=400&fit=crop"
+                alt="Projeto 3"
+              />
+              <div class="project-overlay">
+                <a
+                  href="https://github.com/seuusuario/projeto3"
+                  target="_blank"
+                  class="project-btn"
+                >
+                  <i class="fab fa-github"></i> GitHub
+                </a>
+                <a href="https://aplicativo-financeiro-neon.vercel.app/" target="_blank" class="project-btn">
+                  <i class="fas fa-external-link-alt"></i> Ver Projeto
+                </a>
+              </div>
+            </div>
+            <div class="project-info">
+              <h3>Aplicativo Financeiro</h3>
+              <p>
+                Aplicação web para gestão financeira pessoal com controle de
+                gastos e metas de economia.
+              </p>
+              <div class="project-tech">
+                <span class="tech-tag">HTML5</span>
+                <span class="tech-tag">CSS3</span>
+                <span class="tech-tag">JavaScript</span>
+                <span class="tech-tag">LocalStorage</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 4 -->
+          <div class="project-card reveal">
+            <div class="project-image">
+              <img
+                src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?w=600&h=400&fit=crop"
+                alt="Projeto 4"
+              />
+              <div class="project-overlay">
+                <a
+                  href="https://github.com/seuusuario/projeto4"
+                  target="_blank"
+                  class="project-btn"
+                >
+                  <i class="fab fa-github"></i> GitHub
+                </a>
+                <a href="https://landing-page-premium-eight.vercel.app/" target="_blank" class="project-btn">
+                  <i class="fas fa-external-link-alt"></i> Ver Projeto
+                </a>
+              </div>
+            </div>
+            <div class="project-info">
+              <h3>Landing Page Premium</h3>
+              <p>
+                Landing page institucional com design moderno, animações suaves
+                e alta conversão.
+              </p>
+              <div class="project-tech">
+                <span class="tech-tag">HTML5</span>
+                <span class="tech-tag">CSS3</span>
+                <span class="tech-tag">JavaScript</span>
+                <span class="tech-tag">Animations</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technologies Section -->
+    <section id="technologies" class="technologies">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Tecnologias</h2>
+          <div class="section-line"></div>
+        </div>
+        <div class="tech-grid">
+          <div class="tech-card reveal">
+            <div class="tech-icon">
+              <i class="fab fa-html5"></i>
+            </div>
+            <h3>HTML5</h3>
+            <p>Semântico e acessível</p>
+          </div>
+          <div class="tech-card reveal">
+            <div class="tech-icon">
+              <i class="fab fa-css3-alt"></i>
+            </div>
+            <h3>CSS3</h3>
+            <p>Moderno e responsivo</p>
+          </div>
+          <div class="tech-card reveal">
+            <div class="tech-icon">
+              <i class="fab fa-js"></i>
+            </div>
+            <h3>JavaScript</h3>
+            <p>ES6+ e moderno</p>
+          </div>
+          <div class="tech-card reveal">
+            <div class="tech-icon">
+              <i class="fab fa-sass"></i>
+            </div>
+            <h3>SASS/SCSS</h3>
+            <p>CSS supercharged</p>
+          </div>
+          <div class="tech-card reveal">
+            <div class="tech-icon">
+              <i class="fab fa-git-alt"></i>
+            </div>
+            <h3>Git</h3>
+            <p>Controle de versão</p>
+          </div>
+          <div class="tech-card reveal">
+            <div class="tech-icon">
+              <i class="fab fa-github"></i>
+            </div>
+            <h3>GitHub</h3>
+            <p>Colaboração e deploy</p>
+          </div>
+          <div class="tech-card reveal">
+            <div class="tech-icon">
+              <i class="fas fa-mobile-alt"></i>
+            </div>
+            <h3>Responsivo</h3>
+            <p>Design adaptável</p>
+          </div>
+          <div class="tech-card reveal">
+            <div class="tech-icon">
+              <i class="fas fa-universal-access"></i>
+            </div>
+            <h3>Acessibilidade</h3>
+            <p>WCAG e inclusão</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Contato</h2>
+          <div class="section-line"></div>
+        </div>
+        <div class="contact-content">
+          <p class="contact-text">Vamos trabalhar juntos? Entre em contato!</p>
+          <div class="contact-links">
+            <a
+              href="https://github.com/joaohenrique-dev"
+              target="_blank"
+              class="contact-btn github"
+              title="GitHub"
+            >
+              <i class="fab fa-github"></i>
+              <span>GitHub</span>
+            </a>
+            <a
+              href="https://wa.me/+5551994590782"
+              target="_blank"
+              class="contact-btn whatsapp"
+              title="WhatsApp"
+            >
+              <i class="fab fa-whatsapp"></i>
+              <span>WhatsApp</span>
+            </a>
+            <a
+              href="https://www.instagram.com/joaohenrique.devjr"
+              target="_blank"
+              class="contact-btn instagram"
+              title="Instagram"
+            >
+              <i class="fab fa-instagram"></i>
+              <span>Instagram</span>
+            </a>
+            <a
+              href="https://www.linkedin.com/in/joaohenrique-barbosa/"
+              target="_blank"
+              class="contact-btn linkedin"
+              title="LinkedIn"
+            >
+              <i class="fab fa-linkedin-in"></i>
+              <span>LinkedIn</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <p>&copy; 2003 João Henrique Barbosa. Todos os direitos reservados.</p>
+        <p class="footer-tagline">
+          Feito com <i class="fas fa-heart"></i> e muito café! ☕
+        </p>
+      </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/script.js"></script>
+  </body>
+</html>
